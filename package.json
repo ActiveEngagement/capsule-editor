@@ -67,7 +67,6 @@
     "cm6-theme-basic-dark": "^0.2.0",
     "cm6-theme-basic-light": "^0.2.0",
     "commitlint": "^20.5.3",
-    "dotenv": "^17.4.2",
     "eslint": "^9.39.4",
     "eslint-plugin-vue": "^9.33.0",
     "husky": "^9.1.7",
