@@ -1,5 +1,11 @@
 # [2.0.0-beta.69](https://github.com/ActiveEngagement/capsule-editor/compare/v2.0.0-beta.68...v2.0.0-beta.69) (2026-04-07)
 
+## 3.6.2
+
+### Patch Changes
+
+- [#48](https://github.com/ActiveEngagement/capsule-editor/pull/48) [`a30b8ca`](https://github.com/ActiveEngagement/capsule-editor/commit/a30b8ca42041b5bf02d82d02b7c495e34a86c00d) Thanks [@actengage](https://github.com/actengage)! - Update dependencies, including TypeScript 6, Changesets 3 and eslint-plugin-vue 10.
+
 ## 3.6.1
 
 ### Patch Changes
