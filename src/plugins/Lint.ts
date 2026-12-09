@@ -2,7 +2,7 @@ import type { Action as LintAction } from '@codemirror/lint';
 import { Diagnostic, lintGutter, linter, setDiagnosticsEffect } from '@codemirror/lint';
 import { EditorView, showPanel } from '@codemirror/view';
 import { lint, type CapsuleRuleset, type Hint, type LintOptions } from 'capsule-lint';
-import EditorFooter from 'src/EditorFooter.vue';
+import EditorFooter from '../EditorFooter.vue';
 import actions from '../actions';
 
 export type Action = LintAction & {
