@@ -66,7 +66,7 @@
     "change-case": "^5.4.4",
     "cm6-theme-basic-dark": "^0.2.0",
     "cm6-theme-basic-light": "^0.2.0",
-    "commitlint": "^20.5.3",
+    "commitlint": "^21.3.0",
     "eslint": "^9.39.4",
     "eslint-plugin-vue": "^10.12.1",
     "husky": "^9.1.7",
